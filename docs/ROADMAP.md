@@ -437,6 +437,17 @@ Quien empieza de cero se perdía: la teoría era un temario aparte y los ejercic
 
 ---
 
+## Fase 15 — ✨ Pulido
+
+Antes de enseñarlo: que no se pueda bajar a una zona vacía, que los cambios de pantalla se sientan suaves y unos cuantos retoques visuales. Pruebas en `docs/pruebas/fase-15.md`.
+
+- [x] 15.1 El mapa cabe en la ventana del portátil a pantalla completa: el sistema solar se encoge con la altura y ya no queda scroll hacia un hueco vacío (S)
+- [x] 15.2 Movimiento al cambiar de pantalla: el contenido entra escalonado y el sistema solar se acerca; con «reducir movimiento», solo un fundido (S)
+- [x] 15.3 Cada pantalla nueva empieza arriba (antes heredaba el scroll de la anterior) y el índice de la Biblioteca se desliza (S)
+- [x] 15.4 Retoques: confeti de los planetas con los colores de la marca y en su sitio, premio del planeta en una línea, brillo tenue en las páginas y lecciones bloqueadas más limpias en la Biblioteca (S)
+
+---
+
 ## Reglas para todas las fases
 - **Rama `feature/` por fase** (`feature/fase-1-sabotaje`…) en cada repo afectado. Claude prepara la PR y Miguel revisa y fusiona.
 - **Plan de pruebas obligatorio al terminar cada fase** (`docs/pruebas/fase-N.md` en la API): pruebas automáticas y manuales con su resultado. **No se pasa a la siguiente fase sin ejecutarlo entero en verde.**
